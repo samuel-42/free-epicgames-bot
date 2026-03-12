@@ -21,3 +21,11 @@ Tested with Python 3.13.5.
 
 ## Running the bot
 Run `main.py` located in the `src` directory
+
+## Docker
+The bot can also be run using Docker. \
+You can build the image using the provided Dockerfile as follows: \
+`docker build -t <image-name> .` \
+Then run the image with this command: \
+`docker run -e BOT_TOKEN=<bot-token> -e CHANNEL_ID=<channel-id> --name <container-name> -t <image-name>`,
+replacing the values in angle brackets accordingly.
